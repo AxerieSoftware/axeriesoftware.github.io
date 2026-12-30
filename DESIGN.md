@@ -78,7 +78,7 @@ A plain, well-made studio page. The tools are the whole page, with no headline o
 
 ### Named Rules
 
-- **One accent, small.** Green marks labels and interaction only; the screenshots supply the page's color.
+- **One accent, small.** Green marks labels and interaction only; the logos and screenshots supply the page's color.
 
 ## Typography
 
@@ -86,7 +86,7 @@ Familjen Grotesk for display and tool names, Hanken Grotesk for text. Both are s
 
 ### Hierarchy
 
-- **Heading:** each tool's name.
+- **Heading:** each tool's name, for tools whose logo is an icon. A wordmark takes its place.
 - **Body:** 1.125rem, descriptions capped near 38–46ch.
 - **Label:** the tool's kind and where it runs, in accent green.
 
@@ -110,18 +110,18 @@ The one primary action per tool: an ink pill with a trailing arrow that nudges r
 
 ### Navigation
 
-Wordmark ("Axerie" in ink, "Software" in muted ink) on the left, a GitHub link on the right.
+The Axerie logo in ink on the left, 2rem tall, and a GitHub link on the right.
 
 ### Tool band
 
-Name, kind label, description, action and screenshot, all from one entry in `src/data/tools.ts`. Adding a tool adds a band.
+Logo, kind label, description, action and screenshot, all from one entry in `src/data/tools.ts`. Adding a tool adds a band.
 
 ## Do's and Don'ts
 
 ### Do:
 
-- Show every tool with a real light and dark screenshot.
-- Write copy the way the tools' own sites do: what it does for you, plainly, and "Free and open source, forever."
+- Show every tool with a real light and dark screenshot. A phone app gets its real screens in drawn phones, on a light and a dark ground.
+- Write copy the way the tools' own sites do: what it does for you, plainly.
 
 ### Don't:
 

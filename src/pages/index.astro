@@ -1,4 +1,5 @@
 ---
+import Logo from '../components/Logo.astro';
 import ToolSection from '../components/ToolSection.astro';
 import { TOOLS } from '../data/tools';
 import Base from '../layouts/Base.astro';
@@ -7,20 +8,20 @@ const GITHUB_URL = 'https://github.com/AxerieSoftware';
 const YEAR = 2026;
 ---
 
-<Base title="Axerie" description="Free, open-source tools that add what the software you already use doesn’t do yet.">
+<Base title="Axerie" description="Private photo sharing for family and friends, and free, open-source tools for Monarch Money and .NET.">
 	<header class="wrap top">
-		<a class="wordmark" href="/" aria-label="Axerie home">Axerie</a>
+		<a class="wordmark" href="/" aria-label="Axerie home"><Logo /></a>
 		<a href={GITHUB_URL}>GitHub</a>
 	</header>
 
 	<main class="wrap">
-		<h1 class="visually-hidden">Axerie tools</h1>
+		<h1 class="visually-hidden">Axerie apps and tools</h1>
 
 		{TOOLS.map((tool, index) => <ToolSection tool={tool} isFirst={index === 0} isReversed={index % 2 === 1} />)}
 	</main>
 
 	<footer class="wrap bottom">
-		<p>© {YEAR} Axerie LLC. Every tool is free and open source, with the code on <a href={GITHUB_URL}>GitHub</a>.</p>
+		<p>© {YEAR} Axerie LLC. Wingspan and the .NET Config Wizard are free and open source, with the code on <a href={GITHUB_URL}>GitHub</a>.</p>
 	</footer>
 </Base>
 
@@ -37,12 +38,6 @@ const YEAR = 2026;
 	.top a:not(.wordmark):hover {
 		color: var(--ink);
 	}
-	.wordmark {
-		font: 700 1.375rem / 1 var(--font-display);
-		letter-spacing: -0.02em;
-		text-decoration: none;
-	}
-
 	.bottom {
 		padding-block: 2.5rem 3.5rem;
 		border-top: 1px solid var(--line);

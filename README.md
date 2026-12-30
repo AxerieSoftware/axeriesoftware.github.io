@@ -12,4 +12,4 @@ The home page for Axerie.s tools, built with [Astro](https://astro.build) and de
 
 ## Adding a tool
 
-Add an entry to `src/data/tools.ts`, with light and dark screenshots in `src/assets/screenshots/`.
+Add an entry to `src/data/tools.ts`, with its logo in `src/assets/logos/` and light and dark screenshots in `src/assets/screenshots/`. Logos switch color with `light-dark()`.

@@ -9,6 +9,7 @@ const FALLBACK_WIDTH = 1400;
 const SIZES = '(min-width: 60rem) 62vw, 100vw';
 
 const { tool, isFirst, isReversed } = Astro.props;
+const ToolLogo = tool.logo.image;
 const headingId = `${tool.id}-name`;
 
 async function toSrcset(image: ImageMetadata): Promise<string> {
@@ -23,7 +24,10 @@ const fallback = await getImage({ src: tool.screenshot.light, width: FALLBACK_WI
 
 <section class:list={['tool', { reversed: isReversed }]} aria-labelledby={headingId}>
 	<div class="copy">
-		<h2 id={headingId}>{tool.name}</h2>
+		<h2 id={headingId}>
+			<ToolLogo height={tool.logo.height} aria-hidden="true" />
+			<span class:list={{ 'visually-hidden': tool.logo.isWordmark }}>{tool.name}</span>
+		</h2>
 		<p class="kind">{tool.kind}</p>
 		<p class="description">{tool.description}</p>
 		<a class="action" href={tool.url}>{tool.action}<span aria-hidden="true">→</span></a>
@@ -66,9 +70,15 @@ const fallback = await getImage({ src: tool.screenshot.light, width: FALLBACK_WI
 	}
 
 	h2 {
+		display: flex;
+		gap: 0.75rem;
+		align-items: center;
 		margin: 0;
 		font: 700 clamp(2rem, 3.2vw, 2.75rem) / 1.05 var(--font-display);
 		letter-spacing: -0.025em;
+	}
+	h2 svg {
+		flex: none;
 	}
 	.kind {
 		margin: 0.5rem 0 0;
