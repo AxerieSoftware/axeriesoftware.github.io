@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
 	<title>Axerie</title>
-	<style>rect { fill: #111312; } path { fill: #f3f4f1; } @media (prefers-color-scheme: dark) { rect { fill: #eef0ec; } path { fill: #121413; } }</style>
+	<style>rect { fill: #111312; } g { fill: #f3f4f1; } @media (prefers-color-scheme: dark) { rect { fill: #eef0ec; } g { fill: #121413; } }</style>
 	<rect width="64" height="64" rx="14"/>
-	<path d="M27.4 14h9.2L50 50h-8.6l-2.9-8.2H25.5L22.6 50H14Zm8.8 21-4.2-12-4.2 12Z"/>
+	<g transform="translate(8 12.6) scale(0.32)">
+		<path d="M55 0L87 0L142 100L114 100L89.8 56L52.2 56L28 100L0 100ZM71 21.8L62.1 38L79.9 38Z"/>
+		<path d="M122 0L150 0L121.5 51.8L107.5 26.4Z"/>
+		<path d="M87.5 62.7L101.5 88.2L80.7 126L52.7 126Z"/>
+	</g>
 </svg>

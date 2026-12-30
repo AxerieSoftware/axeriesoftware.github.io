@@ -13,7 +13,7 @@ How to work in this repo. [README.md](README.md) covers what the site is and the
 Follow [docs/code-style.md](docs/code-style.md). In short:
 
 - **Self-documenting first.** Descriptive names, no abbreviations. Comments say why, not what.
-- **Tools are data.** Adding a tool is an entry in `src/data/tools.ts` plus a light and a dark screenshot in `src/assets/screenshots/`, never a layout change.
+- **Tools are data.** Adding a tool is an entry in `src/data/tools.ts` plus its logo in `src/assets/logos/` and a light and a dark screenshot in `src/assets/screenshots/`, never a layout change.
 - **No over-implementation.** Static only: no server, forms, analytics or tracking.
 - **US English** in copy, comments and docs.
 
