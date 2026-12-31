@@ -42,7 +42,11 @@ jobs:
         if: github.ref == 'refs/heads/main'
         env:
           UNLISTED_PAGES: ${{ secrets.UNLISTED_PAGES }}
-        run: printf '%s' "$UNLISTED_PAGES" | base64 --decode | tar --extract --gzip --directory dist
+        run: |
+          printf '%s' "$UNLISTED_PAGES" | base64 --decode > "$RUNNER_TEMP/unlisted-pages.tar.gz"
+          # The upload step lists every file in the public log.
+          tar --list --gzip --file "$RUNNER_TEMP/unlisted-pages.tar.gz" | sed 's|/$||; s|^|::add-mask::|'
+          tar --extract --gzip --file "$RUNNER_TEMP/unlisted-pages.tar.gz" --directory dist
 
       - name: Upload site
         if: github.ref == 'refs/heads/main'
